@@ -1,0 +1,1 @@
+import{i as u}from"./index-COkn1ltB.js";function f(r,o,g){const e=r.groupAges;if(!e)return r;const i=s=>e[s]??0;let t=g?r.groups:r.groups.filter(s=>!u(i(s),o));t.length||(t=r.groups.slice(-1));const p=new Set(t);return{...r,groups:t,items:r.items.filter(s=>p.has(s.group)),checkGroups:t.filter(s=>i(s)<=o)}}export{f as d};

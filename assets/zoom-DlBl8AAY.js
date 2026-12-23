@@ -1,0 +1,1 @@
+const s={k:1,x:0,y:0};function i(t,h,n,m){const a=Math.min(m,Math.max(1,t.k));return{k:a,x:Math.min(0,Math.max(h*(1-a),t.x)),y:Math.min(0,Math.max(n*(1-a),t.y))}}function r(t,h,n,m,a,x,o,M=n,c=m){const k=Math.min(o,Math.max(1,h));return i({k,x:M-(n-t.x)/t.k*k,y:c-(m-t.y)/t.k*k},a,x,o)}export{s as F,i as c,r as z};
